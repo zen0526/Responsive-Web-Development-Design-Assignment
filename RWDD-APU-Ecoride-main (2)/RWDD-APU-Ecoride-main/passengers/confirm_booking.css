@@ -1,0 +1,273 @@
+.find-ride, .bookings{
+    color: #4B5563;
+    padding:10px;
+}
+
+.container-with-button {
+    display:flex;
+    flex-direction: column;
+    max-width: 1200px;
+    width:90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bookings:hover, .find-ride:hover, .leaderboard:hover{
+    background-color: #F5F6F7;
+    color:#242E3C;
+    border-radius: 7px;
+}
+
+.back-button {
+    display:inline-block;
+    text-decoration: none;
+    color:black;
+    border: 1px solid #949596;
+    padding:10px;
+    border-radius: 7px;
+    margin: 20px 0;
+    max-width: 140px;
+}
+
+.pickup-icon img, .destination-icon img {
+    width:30px;
+    height:auto;
+}
+
+.main-container{
+    display:grid;
+    grid-template-columns: 2fr 1fr;
+    gap:30px;
+}
+
+.trip-details-container {
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    border-radius: 15px;
+}
+
+.locations {
+    display:flex;
+    flex-direction: column;
+    gap:15px
+}
+
+.locations .pickup, .locations .destination {
+    display:flex;
+    gap:15px
+}
+
+.pickup-location, .destination-location {
+    display:flex;
+    flex-direction: column;
+    gap:5px
+}
+
+.date-and-time {
+    display:flex;
+    gap:25px;
+    background-color: #F5F6F7;
+    padding:15px;
+    border-radius: 7px;
+}
+
+.driver-details-container {
+    display:flex;
+    gap:15px;
+    background-color: #F7F8F9;
+    padding:15px;
+}
+
+.driver-details-container .profile-name {
+    background: linear-gradient(to right, #0FB67F, #059669);
+    width:55px;
+    height:55px;
+    border-radius: 50%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    font-weight: 600;
+}
+
+.driver-details-container .driver-details {
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+.driver-details .driver-name {
+    font-weight: 500;
+}
+
+.driver-details .driver-rating {
+    color:#4B5576;
+    font-weight: 500;
+}
+
+.driver-details .car-model {
+    color:#4B5576;
+}
+
+.booking-details-container {
+    display:flex;
+    flex-direction: column;
+    gap:15px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    padding:20px 30px;
+    border-radius: 15px;
+}
+
+.booking-details-container p {
+    color:#4B5576;
+}
+
+.pricing-details {
+    display:flex;
+    flex-direction: column;
+    gap:15px;
+    color: #4B5576;
+    font-size: 14px;
+}
+
+.highway-fee, .price-per-seat{
+    display:flex;
+    justify-content: space-between;
+}
+
+.pricing-details .total-price {
+    display:flex;
+    justify-content: space-between;
+}
+
+.total-price h3 {
+    font-size: 14px;
+}
+
+.total-price p{
+    color:#059669;
+    font-weight: 500;
+    font-size: 22px;
+}
+
+.booking-details-container .confirm-booking-button {
+    color:white;
+    background: linear-gradient(to right, #10B880, #05976A);
+    padding:13px;
+    border:0;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.booking-details-container .confirm-booking-button {
+    width:100%;
+    margin-top: 15px;
+}
+
+.modify-seats {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:50px;
+}
+
+.seat-word {
+    display:flex;
+    justify-content: center;
+    color: #4B5576;
+    font-size:13px;
+}
+
+.available-seats {
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.seats-selected {
+    display:flex;
+    justify-content: space-between;
+}
+
+.modify-seats .circle-button {
+    color:#11B981;
+    background-color: white;
+    border:2px solid #11B981;
+    border-radius: 50%;
+    height:45px;
+    width:45px;
+    font-size: 21px;
+    font-weight:600;
+}
+
+.seat-display {
+    color:#059669;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.places {
+    font-weight: 600;
+}
+
+.circle-button:hover {
+    background-color: #0aac78;
+    color: white;
+    cursor: pointer;
+}
+
+.circle-button .restricted, .circle-button.restricted:hover{
+    color:#9CA3AF;
+    border-color: #D1D5DB;
+    background-color: white;
+    cursor:not-allowed;    
+}
+
+.leaderboard {
+    color:#4B5563;
+    padding:10px;
+    text-decoration: none;
+}
+
+
+@media screen and (max-width:818px) {
+    .main-container {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .trip-details-container, .booking-details-container {
+        max-width:100%;
+        max-width: 420px;
+    }
+
+    .booking-details-container {
+        width:70%;
+        min-width: auto;
+        max-width: 400px;
+    }
+
+    .trip-details-container {
+        width:70%;
+        max-width: 420px;
+    }
+}
+
+@media screen and (max-width:525px) {
+    .back-button {
+        font-size: 13px;
+        max-width: 115px;
+    }
+}
+
+@media screen and (max-width:700px) {
+    .nav-links a {
+        font-size:13px;
+        padding:5px;
+    }
+}

@@ -1,0 +1,66 @@
+* {
+    margin: 0 0 0 0;
+}
+
+.passenger-topbar {
+    display: flex;
+    align-items: center;
+    text-wrap: nowrap;
+    justify-content: space-between;
+    padding:0 16%;
+}
+
+.logo-name {
+    padding-top: 0.7%;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10%;
+    padding-right: 8%;
+}
+
+.nav-links a{
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.profile-pic img{
+    width:35px;
+    height:auto;
+}
+
+@media screen and (max-width: 950px){
+    .passenger-topbar {
+        padding:0 7%;
+    }
+
+    .logo-name {
+        padding-top: 1.2%;
+    }
+}
+
+@media screen and (max-width:522px) {
+    .passenger-topbar {
+        padding: 0 3%;
+    }
+
+    .logo-name img {
+        width:80px;
+        height:auto;
+    }
+
+    .nav-links a {
+        font-size:13px;
+    }
+
+    .profile-pic img {
+        width:20px;
+        height:auto;
+    }
+
+    .nav-links {
+        gap:0;
+        padding-right:0;
+    }
+}

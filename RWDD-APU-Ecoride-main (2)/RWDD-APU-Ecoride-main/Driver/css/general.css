@@ -1,0 +1,53 @@
+.container {
+    max-width: 1200px;
+    width: 95%;
+    margin: 0 auto; 
+}
+
+main.container{
+    margin: clamp(2rem, 5vh, 6rem) auto 0;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #efefef;
+    width: 100%;
+}
+
+
+
+/* Pages */
+.page-title{
+    margin-bottom: 3px;
+}
+
+.page-heading2{
+    margin-bottom: 3px;
+}
+
+.page-description{
+    font-size: var(--text-sm);
+    color: var(--text-gray);
+}
+
+.card-styled{
+    background-color: #ffffff;
+    border: 1px solid #00000032;
+    border-radius: 5px;
+    box-shadow: 
+        /* offset-x offset-y blur-radius spread-radius color */
+        0 2px 8px rgba(0, 0, 0, 0.06);
+    padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,233 @@
+.profilePage-container{
+    display: flex;
+    flex-direction: column
+}
+
+.profilePage-profilePicture{
+    height: 80px;
+    width: 80px;
+    border: 4px solid black;
+    border-radius: 50%;
+
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 10px;
+}
+
+.profilePage-name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+.profilePage-name p{
+    font-size: var(--text-2xl);
+    font-weight: var(--font-semibold);
+}
+
+/* InformationContent */
+.profilePage-informationContent-container{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.profilePage-sideBar{
+    height: 150px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0;
+    border-radius: 1em;
+    overflow: hidden;
+}
+
+.profilePage-sideBar button{
+    background-color: white;
+    flex: 1;
+    color: var(--text-gray);
+    font-size: var(--text-base);
+    /* border: 1px solid gray; */
+    overflow: hidden;
+    padding: 20px;
+    box-sizing: border-box;
+
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    cursor: pointer;;
+}
+.profilePage-sideBar button:hover:not(.active){
+    background-color: color-mix(in srgb, var(--text-light), transparent 92%);
+    font-weight: var(--font-semibold);
+}
+
+.profilePage-sideBar button.active{
+    /* Green with 50% transparency */
+    background-color: color-mix(in srgb, var(--primary-green), transparent 92%);
+    color: var(--primary-green);
+    font-weight: var(--font-semibold);
+}
+
+
+
+.profilePage-sideBar hr{
+    height: 2px;
+}
+
+
+/* Main Content */
+.profilePage-informationContent-main{
+    border-radius: 1em;
+    flex: 1;
+}
+
+.form--profilePage-informationContent-personalContent{
+    display: flex;
+    flex-direction: column;
+}
+
+.profilePage-content-title{
+    font-size: var(--text-2xl);
+    font-weight: var(--font-semibold);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.formValidation-errorBox{
+    align-self: stretch;
+    background-color: #ffeaea;
+    margin-top: 5px;
+    color: #b3261e;
+    padding: 5px 12px;
+}
+
+.formValidation-errorBox p{
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+    line-height: 1.4;
+}
+
+
+/* Profile Info & Vehicle Buttons */
+.profile-button-cancelSave{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.profile-button-cancelSave button{
+    height: 40px;
+    border-radius: 0.4em;
+    padding: min(3vw, 10px) min(4vw, 14px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    white-space: nowrap;
+}
+
+
+
+
+.profilePage-button-cancel{
+    background-color: rgb(241, 241, 241);
+    border: 2px solid rgba(128, 128, 128, 0.2);
+    color: black;
+}
+
+.profilePage-button-cancel:hover{
+    background-color: var(--button-cancel-bg);
+    border-color: var(--button-cancel);
+    color: var(--button-cancel);
+}
+
+.profilePage-button-save{
+    background-color: var(--primary-green);
+    color: white;
+    border: 0px none;
+}
+
+.profilePage-button-save:hover{
+    filter: brightness(110%);
+}
+
+/* Rating & Reviews */
+.mR-reviews-ratingStar{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 3px;
+}
+.mR-reviews-ratingStar p{
+    line-height: 1;
+    position: relative;
+    bottom: -2px;
+    
+}
+.profilePage-informationContent-ratingReviews-container{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.profilePage-informationContent-ratingReviews-container .page-heading2{
+    margin-bottom: 15px;
+}
+.profilePage-rideReview-rideInfo{
+    margin-bottom: 15px;
+}
+.profilePage-rideReview-rideInfo p{
+    font-weight: var(--font-semibold);
+}
+
+.rc--route-location-name{
+    font-size: var(--text-base);
+}
+
+.profilePage-rideReview-card{
+    margin-bottom: 30px;
+}
+
+.profilePage-rideReview-card hr{
+    margin-bottom: 20px;
+}
+.profilePage-rideReview-card .mR-reviews-passenger-card{
+    background-color: rgb(251, 251, 251);
+    box-shadow: none;
+    border-radius: 0.6em;
+}
+
+/* Interactive Sidebar */
+.profilePage-informationContent-container .hidden{
+    display: none !important;
+}
+
+
+@media (max-width:750px){
+    .profilePage-informationContent-container{
+        flex-direction: column;
+    }
+    .profilePage-sideBar{
+        height: 50px;
+        width: 100%;
+        flex-direction: row;
+
+    }
+    .profilePage-sideBar hr{
+        display: none;
+    }
+    .profilePage-sideBar button{
+        justify-content: center;
+    }
+}
+
+

@@ -1,0 +1,269 @@
+.find-ride {
+    background-color: #D1FAE5;
+    color: #059669;
+    padding:10px;
+    border-radius: 7px;
+}
+
+.bookings {
+    color: #4B5563;
+    padding:10px;
+}
+
+.bookings:hover, .leaderboard:hover{
+    background-color: #F5F6F7;
+    color:#242E3C;
+    border-radius: 7px;
+}
+
+.search-for-driver {
+    width: 100%;
+    background: linear-gradient(to right, #0FB67F, #059669);
+    padding: 30px 0px 35px 0px;
+    text-align: center;
+    color:white;
+}
+
+.search-for-driver h1 {
+    padding-bottom: 15px;
+    font-size: 42px;
+}
+
+.search-for-driver p {
+    padding-bottom: 2%;
+    
+}
+
+.search-area {
+    display: flex;
+    background-color: white;
+    color:black;
+    border-radius: 15px;
+    max-width: 1000px;
+    width:85%;
+    margin: 0 auto;
+}
+
+.text-search {
+    display:flex;
+    justify-content:space-between;
+    flex-grow:1;
+    padding: 1.5% 2%;
+}
+
+label {
+    font-size: 12px;
+    color:rgb(100, 100, 100)
+}
+
+.search-input {
+    display:flex;
+    flex-direction: column;
+    text-align: left;
+    width:20%
+}
+
+ .search-input input, 
+.search-input select {
+    border: 0;
+    margin-top: 3%;
+    font-size: 90%;
+}
+
+hr {
+    background-color: grey;
+}
+
+.search-button {
+    background-color: #0BAA77;
+    color:white;
+    width:10%;
+    border-radius: 10px;
+    border: 0;
+    margin:6px
+}
+
+.main-content {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    width:100%;
+}
+
+.rides-container {
+    width:90%;
+    max-width:1200px;
+    display:flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+.available-rides {
+    width:90%;
+    max-width: 1200px;
+    padding-top: 60px;
+    padding-bottom: 25px;
+    font-weight: 700;
+}
+
+.ride-details {
+    border: 2px solid #eee;
+    border-radius: 15px;
+    padding: 20px;
+    width: 320px;
+    box-shadow: 1px 4px 4px rgba(0,0,0,0.05);
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.driver-details {
+    display:flex;
+    gap:15px;
+}
+
+.driver-name {
+    font-weight: 600;
+}
+
+.car-and-time-information-container {
+    display:grid;
+    grid: auto auto / auto auto;
+    gap:10px;
+    background-color: rgb(247, 247, 247);
+    padding:10px;
+    border-radius: 12px;
+}
+
+.price-and-book {
+    display:flex;
+    justify-content: space-between;
+}
+
+.price-and-book .price {
+    font-size: 25px;
+}
+
+.price-and-book p {
+    padding-top: 10px;
+}
+
+.price-and-book a {
+    background-color: #0BAA77;
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    padding:15px;
+    text-decoration: none;
+}
+
+.driver-profile-pic {
+    display:flex;
+    justify-content: center;
+    background-color: #0BAA77;
+    border-radius: 50%;
+    width:40px;
+    height: 40px;
+    align-items: center;
+    color: white;
+    font-size: 15px;
+}
+
+.locations {
+    display:flex;
+    flex-direction: column;
+    gap:6px
+}
+
+.locations p {
+    font-size: 14px;
+    color:grey;
+}
+
+.locations h4 {
+    font-weight: 600;
+}
+
+.no-rides {
+    color:grey;
+}
+
+.driver-profile-link {
+    text-decoration: none;
+    color:inherit;
+}
+
+.leaderboard {
+    color:#4B5563;
+    padding:10px;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 950px){
+    .search-for-driver h1 {
+        font-size: 35px;
+        padding: 0 2%
+    }
+    
+    .search-for-driver p {
+        padding-left:1%;
+        padding-right:1%;
+        padding-top:2%
+    }
+
+    .search-area {
+        display:flex;
+        flex-direction: column;
+        padding-bottom: 5px;
+    }
+
+    .text-search {
+        display:flex;
+        flex-direction: column;
+        gap:8px;
+        font-size: 14px;
+        padding:13px;
+    }
+    
+
+    .search-input{
+        width:100%;
+        margin-top: 1%;
+    }
+
+    .search-input label {
+        margin-bottom: 1%;
+    }
+
+    .search-input input,
+    .search-input select{
+        margin-top:0;
+    }
+
+    .search-button {
+        width:97%;
+        padding: 1.5% 0;
+        align-self: center;
+    }
+
+    hr {
+        border:0;
+        height: 1px;
+        background-color: #eee;
+    }
+}
+
+@media screen and (max-width:522px) {
+    .search-button {
+        width:95%;
+        padding: 7px;
+    }
+}
+
+@media screen and (max-width:700px) {
+    .nav-links a {
+        font-size:13px;
+        padding:5px;
+    }
+}

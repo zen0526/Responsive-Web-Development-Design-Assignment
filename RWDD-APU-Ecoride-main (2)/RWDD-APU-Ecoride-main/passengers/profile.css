@@ -1,0 +1,201 @@
+.find-ride {
+    color: #4B5563;
+    padding:10px;
+}
+
+.bookings {
+    color: #4B5563;
+    padding:10px;
+}
+
+.find-ride:hover, .bookings:hover, .leaderboard:hover{
+    background-color: #F5F6F7;
+    color:#242E3C;
+    border-radius: 7px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ccc;
+}
+
+h1 {
+    padding: 10px 0 20px 0;
+    text-align: left;
+}
+
+.everything {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding:20px;
+}
+
+.profile-and-buttons .profile {
+    max-width:200px;
+    padding:30px;
+    display:flex;
+    flex-direction: column;
+    gap:15px;
+    align-items: center;
+    border-radius: 14px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.2);
+}
+
+.profile-and-buttons {
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    width:270px;
+}
+
+.big-profile-pic {
+    background-color: #0BAA77;
+    width:80px;
+    height:80px;
+    border-radius: 50%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.buttons {
+    max-width: 240px;
+    border-radius: 14px;
+    padding:10px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.2);
+}
+
+.info button, .security button {
+    border:0;
+    padding:10px;
+    border-radius: 7px;
+    width:100%;
+    text-align: left;
+    background-color: white;
+}
+
+.main-container {
+    display:flex;
+    gap:20px;
+    width: 100%;
+}
+
+.main-section {
+    box-shadow: 0 0 4px rgba(0,0,0,0.2);
+    padding:30px 30px;
+    border-radius: 14px;
+    flex:1;
+}
+
+form {
+    padding-top: 20px;
+}
+
+.header {
+    display:flex;
+    flex-direction: column;
+    gap:7px;
+}
+
+.header p {
+    padding-bottom: 10px;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+}
+
+.content button {
+    background-color: #0BAA77;
+    color:white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border:0;
+}
+
+.content button:hover {
+    cursor: pointer;
+    background-color: #0a9669;
+}
+
+.header p {
+    color:grey
+}
+
+.content label {
+    color:rgb(66, 66, 66);
+    padding-bottom:10px;
+}
+
+.content input{
+    padding: 10px;
+    border-radius: 10px;
+    border:1px solid rgba(128,128,128,0.5);
+}
+
+.hidden {
+    display:none !important;
+}
+
+.active-button {
+    background-color: #ECFDF5 !important;
+    color: #2A9669 !important;
+}
+
+.buttons button {
+    cursor:pointer;
+}
+
+.logout-button {
+    display:block;
+    text-align: center;
+    background-color: #EF4444;
+    color:white;
+    padding:10px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 10px;
+    max-width: 240px;
+}
+
+.logout-button:hover {
+    background-color: #DC2626;
+}
+
+.leaderboard {
+    color:#4B5563;
+    padding:10px;
+    text-decoration: none;
+}
+
+@media screen and (max-width:508px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .profile-and-buttons .profile, .profile-and-buttons .buttons {
+        width:100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .profile-and-buttons, .main-section {
+        width: 100%;
+        max-width:100%;
+        box-sizing: border-box;
+    }
+}
+
+@media screen and (max-width:700px) {
+    .nav-links a {
+        font-size:13px;
+        padding:5px;
+    }
+}

@@ -1,0 +1,573 @@
+.find-ride {
+    color: #4B5563;
+    padding:10px; 
+}
+
+.my-bookings {
+    background-color: #D1FAE5;
+    color: #059669;
+    padding:10px;
+    border-radius: 7px;
+}
+
+.find-ride:hover, .leaderboard:hover{
+    background-color: #F5F6F7;
+    color:#242E3C;
+    border-radius: 7px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ccc;
+}
+
+.back-button {
+    padding-top:40px;
+}
+
+.back-button a{
+    text-decoration: none;
+    padding: 10px;
+    border:1px solid #c7c7c7;
+    border-radius: 7px;
+    color: black;
+}
+
+h1 {
+    padding: 30px 0px;
+}
+
+.main-content {
+    width: 90%;
+    max-width:1000px;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+}
+
+.booking-status {
+    display:flex;
+    justify-content: center;
+    flex-grow:1;
+    max-width:1000px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    padding: 5px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    gap:3px;
+}
+
+.booking-status .active-status, .booking-status .status {
+    padding: 15px 0px;
+    border:0;
+    border-radius: 7px;
+    flex:1    
+}
+
+.booking-status .active-status {
+    background-color: #0BAA77;
+    color:white;
+}
+
+.booking-status .status {
+    background-color: white;
+    color:gray;
+}
+
+.bookings {
+    max-width:1000px;
+}
+
+.bookings .booking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+    background-color: white;
+    box-shadow: 0px 2px 4px rgba(0,0,0,0.05);
+}
+
+.status-holder {
+    color:white;
+    font-size: 13px;
+    padding: 6px 12px;
+    margin: 3px 8px;
+    border-radius: 14px;
+} 
+
+.Upcoming .status-holder {
+    background-color: #059669;
+    font-weight: 600;
+}
+
+.Ongoing .status-holder {
+    background-color: #F59E0B;
+    font-weight: 600;
+}
+
+.Completed .status-holder {
+    background-color: #0BAA77;    
+    font-weight: 600;
+}
+
+.Cancelled .status-holder {
+    background-color: #EF4444;
+    font-weight: 600;
+}
+
+.book-status {
+    font-size: 11px;
+    font-weight: 700;
+    color: #4B5563;     
+    background-color: #E5E7EB;
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    margin: 3px 6px;
+}
+
+.driver-details {
+    display: flex;
+    gap:15px;
+    padding: 15px 20px;
+}
+
+.driver-profile-pic {
+    background-color: #0BAA77;
+    border-radius: 50%;
+    width: 45px;
+    height:45px;
+    color:white;
+    font-size: 15px;
+    font-weight: 600;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.locations{
+    display: flex;
+    gap:200px;
+    background-color: rgb(190, 241, 224);
+    padding:20px;
+    margin: 0px 20px;
+    border-radius: 12px;
+    align-items: center;
+}
+
+.locations img {
+    width:20px;
+    height:auto;
+
+}
+
+.arrow {
+    color:#059669;
+    font-size: 20px;
+}
+
+.details-and-price {
+    max-width: 1000px;
+    display:flex;
+    justify-content: space-between;
+    padding:20px;
+}
+
+.price {
+    color:#119b6f;
+    font-size: 24px;
+    font-weight:800;
+}
+
+.details {
+    width: 50%;
+    display:flex;
+    font-size: 15px;
+    gap:6%;
+    text-wrap-mode: nowrap;
+}
+
+
+.buttons {
+    background-color:white;
+    display:flex;
+    gap:10px;
+    padding:15px;
+    border-top: 1px solid #E5E7EB;
+    max-width: 1000px;
+}
+
+.cancel {
+    padding:10px 0;
+    margin-left: 5px;
+    width:49%;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #D1D5D8;
+
+    border-radius: 9px;
+}
+
+.cancel:hover {
+    cursor:pointer;
+    background-color: #f1f1f1;
+}
+
+.view-details { 
+    padding:10px 0;
+    margin-right: 5px;
+    width: 49%;
+    background-color:#12ac7b;
+    color:white;
+    border:0;
+    border-radius: 9px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+}
+
+.no-bookings {
+    color:grey;
+    margin:10px
+}
+
+.booking-card {
+    display: none;
+    background-color: white;
+    border-radius: 12px;
+    overflow:hidden;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0px 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.booking-card.show-card {
+    display:block;
+}
+
+.booking-status button:not(.active-status):hover {
+    background-color: rgb(236, 236, 236);
+    cursor:pointer
+}
+
+.category-empty-message {
+    display:none;
+    text-align: center;
+    padding: 50px 20px;
+    color:#6B7280;
+}
+
+.category-empty-message h3 {
+    margin-bottom: 10px;
+    color:#374151;
+}
+
+.leave-review {
+    padding:10px 0;
+    margin-left: 5px;
+    width:49%;
+    background-color: rgb(255, 255, 255);
+    border:1px solid;
+    border-color: #969696;
+    border-radius: 9px;
+}
+
+.leave-review:hover {
+    background-color: rgb(247, 247, 247);
+    cursor: pointer;
+}
+
+.view-details.full-width {
+    width:100%;
+}
+
+.cancel-booking-popup {
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background-color: white;
+    padding:30px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 400px;
+    width:80%;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+
+.popup-content h3 {
+    margin-bottom: 10px;
+    color: #1F2937;
+}
+
+.popup-content p {
+    color: #4B5563;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.popup-buttons {
+    display:flex;
+    gap:15px;
+}
+
+.close-button {
+    flex:1;
+    padding:12px;
+    background-color: white;
+    color: #4b5563;
+    border: 1px solid #D1D5D8;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor:pointer;
+}
+
+.confirm-button {
+    flex:1;
+    padding:12px;
+    background-color: #EF4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor:pointer;
+}
+
+.close-button:hover {
+    background-color: #F9FAFB;
+}
+
+.confirm-button:hover {
+    background-color: #DC2626;
+}
+
+.view-details:hover {
+    background-color:#059669;
+}
+
+.cancel-booking-popup .review-content {
+    position: relative;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.cancel-booking-popup .review-content form {
+    width:100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.review-close-button {
+    position:absolute;
+    top: 20px;
+    right: 20px;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 50%;
+    width:35px;
+    height:35px;
+    cursor:pointer;
+    color:#6B7280;
+    font-weight: bold;
+}
+
+.review-close-button:hover {
+    background-color: #F3F4F6;
+}
+
+.ride-status {
+    background-color: #D1FAE5;
+    color:#059669;
+    padding:8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.title h3 {
+    margin-bottom: 8px;
+    font-size:24px;
+}
+
+.title p {
+    color:#6B7280
+}
+
+.driver-and-location {
+    display:flex;
+    align-items: center;
+    gap:15px;
+    background-color: #F9FAFB;
+    padding:5px 20px;
+    border-radius: 12px;
+    width:100%;
+    box-sizing: border-box;
+}
+
+.name-and-locations {
+    text-align: left;
+}
+
+.name-and-locations h4 {
+    margin: 20px 0 5px 0;
+    color:#1F2937;
+}
+
+.name-and-locations p {
+    color: #6B7280
+}
+
+.review-rating {
+    width:100%;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+    text-align: left;
+}
+
+.review-rating label {
+    font-weight: 600;
+    color: #374151;
+    font-size: 14px;
+}
+
+.review-text {
+    width:100%;
+    height:100px;
+    padding:12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+.submit-review-button {
+    width:100%;
+    padding:14px;
+    background-color: #10B981;
+    color:white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight:600;
+    margin-top:10px;
+}
+
+.submit-review-button:hover {
+    cursor:pointer;
+    background-color: #059669;
+}
+
+.star-rating-container {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:5px;
+    margin-bottom: 10px;
+}
+
+.star-rating {
+    font-size:40px;
+    color:#D1D5DB;
+    cursor: pointer;
+    display:flex;
+    gap:20px
+}
+
+.star.active {
+    color:#F59E0B
+}
+
+.rate-label {
+    color:#6B7280
+}
+
+.reviewed {
+    color: #9CA3AF;
+    border-color: #E5E7EB;
+    background-color: #F9FAFB;
+    cursor:not-allowed
+}
+
+.leave-review.reviewed:hover {
+    background-color: #F9FAFB;
+}
+
+.leaderboard {
+    color:#4B5563;
+    padding:10px;
+    text-decoration: none;
+}
+
+@media screen and (max-width:838px) {
+    .locations {
+        gap:100px
+    }
+}
+
+@media screen and (max-width: 759px) {
+    .details-and-price {
+        flex-direction: column;
+        gap:10px;
+    }
+    
+    .details {
+        flex-direction: column;
+        gap:10px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .cancel {
+        width:100%;
+        margin-left: 0;
+        border-radius: 7px;
+    }
+
+    .leave-review {
+        width:100%;
+        margin-left: 0;
+        border-radius: 7px;        
+    }
+
+    .view-details {
+        width:100%;
+        border-radius: 7px;
+    }
+
+    .locations {
+        height:auto;
+        flex-direction: column;
+        gap:5px;
+        align-items: flex-start;
+        padding:15px;
+    }
+
+    .arrow {
+        transform: rotate(90deg);
+        align-self: center;
+        margin:5px 0;
+    }
+}
+
+@media screen and (max-width:700px) {
+    .nav-links a {
+        font-size:13px;
+        padding:5px;
+    }
+}

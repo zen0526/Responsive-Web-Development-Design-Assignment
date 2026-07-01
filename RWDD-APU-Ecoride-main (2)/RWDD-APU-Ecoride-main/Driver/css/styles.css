@@ -1,0 +1,84 @@
+
+:root{
+    /* Color Palette */
+    /* --- Primary Theme (Green) --- */
+    --primary-green: #059669;
+    --primary-hover: #047857;
+    --primary-light: #ECFDF5;
+
+    /* --- Neutral Palette (Grays & Backgrounds) --- */
+    --default-background: #F8FAFC;
+    --text-dark: #0F172A;
+    --text-gray: #475569;
+    --text-light: #94A3B8;
+    --border-gray: #E2E8F0;
+    --bg-input: #F1F5F9;
+    --bg-card: #FFFFFF;
+    
+    /* --- Status: Ride Lifecycle --- */
+    --status-ongoing-bg: #ECFDF5;
+    --status-ongoing-text: #065F46;
+    
+    --status-upcoming-bg: #DBEAFE;
+    --status-upcoming-text: #1D4ED8;
+    
+    --status-completed-bg: #F0FDF4;
+    --status-completed-text: #15803D;
+    
+    --status-cancelled-bg: #FEF2F2;
+    --status-cancelled-text: #B91C1C;
+
+    --button-cancel-bg: rgba(185, 28, 28, 0.1);
+    --button-cancel: #B91C1C;
+
+    /* --- Status: Payment (The Segmented Control Pair) --- */
+    --status-paid-bg: #DCFCE7;
+    --status-paid-text: #15803D; /* Your green label: 006045 works here too */
+    
+    --status-unpaid-bg: #FEE2E2;
+    --status-unpaid-text: #7F1D1D; /* Your deep red label */
+    
+    --status-pending-bg: #FEF3C7;
+    --status-pending-text: #B45309;
+
+    /* --- Layout Standards --- */
+    --radius-card: 24px;
+    --radius-btn: 16px;
+    --radius-pill: 999px;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+    /* Typography */
+    /* Responsive Font Sizes using clamp() */
+    --text-xs: clamp(0.7rem, 1.5vw, 0.75rem);   /* Labels, metadata */
+    --text-sm: clamp(0.8rem, 1.8vw, 0.875rem); /* Input labels */
+    --text-base: clamp(0.9rem, 2vw, 1rem);     /* Default body text */
+    --text-lg: clamp(1rem, 2.2vw, 1.125rem);   /* Emphasized body */
+    --text-xl: clamp(1.1rem, 2.5vw, 1.25rem);  /* Section titles */
+    --text-2xl: clamp(1.25rem, 3vw, 1.5rem);   /* Card headings */
+    --text-3xl: clamp(1.5rem, 4vw, 1.875rem);  /* Page headings */
+    --text-5xl: clamp(2.5rem, 6vw, 3rem);      /* Large ratings/prices */
+
+    /* Font Weights */
+    --font-normal: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+
+    --padding-normal: min(3vw, 12px) min(4vw, 16px);
+
+    /* Padding */
+    --padding-button: min(3vw, 12px) min(4vw, 16px); /* Buttons */
+}
+
+:root{
+    h1 { font-size: var(--text-3xl); font-weight: var(--font-bold); }
+    h2 { font-size: var(--text-2xl); font-weight: var(--font-bold); }
+    h3 { font-size: var(--text-xl); font-weight: var(--font-bold); }
+}
+
+
+
+
+
+
+
